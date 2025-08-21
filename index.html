@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatport</title>
+    <style>
+        body{
+            background-color: black;
+        }
+
+        .container {
+            display: flex;
+             justify-content: center; 
+            align-items: center;     
+            height: 100vh;           
+        }
+
+        #imagem {
+                opacity: 0.2;
+        }
+
+        .text-overlay {
+            position: absolute; 
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white; 
+            text-align: center; 
+            z-index: 10; 
+            width: 100%;      
+            padding: 10px; 
+            box-sizing: border-box;
+            letter-spacing: 3px; 
+            font-size: 5rem;
+
+        }
+
+        .text-overlay2 {
+            position: absolute; 
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -1%);
+            color: white; 
+            text-align: center; 
+            z-index: 10; 
+            width: 100%;      
+            padding: 10px; 
+            box-sizing: border-box; 
+            line-height: 80px;
+            letter-spacing: 10px;
+            font-family: "Lucida Handwriting", cursive;
+        }
+
+        .button {
+            all: unset;                   
+            background: transparent;      
+            border: 2px solid white;      
+            color: white;                 
+            padding: 10px 20px;                     
+            cursor: pointer;             
+            text-align: center;
+            transition: 0.3s; 
+            letter-spacing: 8px; 
+            position: absolute; 
+            top: 55%;
+            left: 50%;
+            transform: translate(-50%, 100%);         
+        }
+
+
+        .logo {
+            color: white; 
+            letter-spacing: 3px;
+            position: absolute;  
+            top: 20px;         
+            left: 20px; 
+            font-size: 24px; 
+            font-weight: bold;    
+            font-family:"Lucida Sans";
+        }
+        .logo:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+        }
+
+        .linhas {
+            position: fixed;  
+            top: 10px;           
+            right: 10px;          
+            width: 40px;          
+            height: auto;  
+            cursor: pointer; 
+        }
+        .linhas:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+        }
+        
+            
+
+    </style>
+    
+</head>
+
+
+<body>
+    <div class="container">
+        <div id="imagem">
+            <img src="img/fone.png" alt="fone" width="800" height="550">
+        </div> 
+
+        <div class="text-overlay">
+            <b>BEATPORT</b>
+        </div>   
+    </div>
+
+    <div class="text-overlay2">
+        redesign concept
+    </div> 
+
+    <div class="button">
+        DECOUVRIR
+    </div>
+
+    <div class="logo">
+        CREATIVEPARK
+    </div>
+
+    <div class="linhas">
+        CREATIVEPARK
+    </div>
+
+    <div class="linhas">
+            <img src="img/clipart365828.png" alt="Saiba Mais" width="47">
+    </div> 
+    
+</body>
+</html>
